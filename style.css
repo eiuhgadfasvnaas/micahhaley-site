@@ -1,5 +1,5 @@
 /* micahhaley.com v2 — modeled on the original Squarespace look */
-:root{--navy:#14233b;--amber:#e8a03a;--sun:#f6c768;--cream:#fbf1dc;--teal:#2a8f8a;--sky:#bfe3de;--ink:#14233b;--text:#38383b;--muted:rgba(56,56,59,.72);--line:#14233b;--orange:#f26b21;--max:1320px}
+:root{--navy:#14233b;--amber:#e8a03a;--sun:#f6c768;--cream:#fbf1dc;--teal:#1f6f6b;--sky:#bfe3de;--ink:#14233b;--text:#38383b;--muted:rgba(56,56,59,.72);--line:#14233b;--orange:#f26b21;--max:1320px}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300;color:var(--text);background:#fff;line-height:1.6;font-size:16px}
