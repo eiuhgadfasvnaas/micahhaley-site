@@ -182,3 +182,7 @@ footer.site .soc a:hover{color:var(--orange)}
   .hero{padding:6vh 0 12vh}
   .hero .pic img,.row .pic img{box-shadow:8px 8px 0 var(--navy)}
 }
+
+/* spacing after colored hero */
+.hero+.notice{margin-top:6vh}
+.hero{margin-bottom:2vh}
